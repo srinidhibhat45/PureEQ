@@ -50,7 +50,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
+import app.pureeq.ui.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -81,6 +81,7 @@ import app.pureeq.ui.kindLabel
 import app.pureeq.ui.outputName
 import app.pureeq.ui.titleRes
 import app.pureeq.ui.components.StepScaffold
+import app.pureeq.ui.components.Bullet
 import app.pureeq.ui.theme.StatusColors
 import kotlinx.coroutines.delay
 import kotlin.math.roundToInt
@@ -109,9 +110,7 @@ fun IntroScreen(vm: AppViewModel) {
                 R.string.setup_intro_tip_room,
                 R.string.setup_intro_tip_effects,
                 R.string.setup_intro_tip_noise_cancelling,
-            ).forEach {
-                Text("•  ${stringResource(it)}", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
+            ).forEach { Bullet(stringResource(it)) }
         }
         SectionCard {
             Row(Modifier.switchRow(draft.includeHearing, onChange = vm::setIncludeHearing), verticalAlignment = Alignment.CenterVertically) {
@@ -157,7 +156,7 @@ fun HeadphonesScreen(vm: AppViewModel) {
         val draft by vm.draft.collectAsStateWithLifecycle()
         LaunchedEffect(output) { vm.updateDevice() }
         Headline(stringResource(R.string.setup_headphones_headline), stringResource(R.string.setup_headphones_subtitle))
-        SectionCard(padding = 22.dp) {
+        SectionCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(
                     deviceIcon(output), null, Modifier.size(40.dp),
@@ -289,7 +288,7 @@ fun QuietScreen(vm: AppViewModel) {
             stringResource(R.string.setup_quiet_headline),
             stringResource(R.string.setup_quiet_subtitle),
         )
-        SectionCard(padding = 22.dp) {
+        SectionCard {
             val level = quiet.level
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Rounded.GraphicEq, null, Modifier.size(36.dp), tint = MaterialTheme.colorScheme.primary)

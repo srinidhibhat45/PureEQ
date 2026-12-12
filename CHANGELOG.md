@@ -2,6 +2,11 @@
 
 Each version's section is the release note shown on the phone (ota/publish.py reads it).
 
+## 1.8.1
+- The taste test explains itself: A and B are the same music with different bass and treble, and a short How it works card before you start says how to compare and what each answer does. Same is now Can't tell.
+- Hear the difference straight away: Your sound and Original now sit at the top of your profile, so you can switch between them while the music plays, at the same loudness.
+- Cleaner screens: sentences no longer leave a single word on a line of their own, numbers stay with their words, shorter wording keeps most lines to one, bullet points wrap neatly, the welcome card is centred, and text is a little less spaced out.
+
 ## 1.8.0
 - A calmer look in the logo's colours: quiet graphite throughout, the logo's blue only for what's on or chosen, and your EQ curve drawn blue to coral like the logo's bars. The logo sits by the name on the home screen.
 - The switch that turns PureEQ on now sits at the top of the home screen, tinted while it's on, with the headphones playing now.

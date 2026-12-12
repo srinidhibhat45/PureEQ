@@ -163,10 +163,14 @@
     <string name="taste_intro_start">तुलना शुरू करें</string>
     <string name="taste_intro_skip">छोड़ें, सिर्फ़ साउंड चेक इस्तेमाल करें</string>
     <string name="taste_intro_headline">अब बताइए, आपको क्या पसंद है?</string>
-    <string name="taste_intro_subtitle">एक ही संगीत पर A या B चुनें। दोनों की आवाज़ बराबर है, इसलिए अपने कानों पर भरोसा करें। आम तौर पर 5 से 7 राउंड।</string>
+    <string name="taste_intro_subtitle">एक ही संगीत, बस बेस और ट्रेबल अलग।</string>
+    <string name="taste_steps_title">यह कैसे काम करता है</string>
+    <string name="taste_step_1">संगीत चलाएं, फिर A और B के बीच स्विच करें।</string>
+    <string name="taste_step_2">जो अच्छा लगे उसे चुनें, या पता नहीं।</string>
+    <string name="taste_step_3">आम तौर पर 5 से 7 राउंड। कोई जवाब गलत नहीं है।</string>
     <!-- "रीसेट करें" is a button in Fine-tune. -->
     <string name="taste_redo_headline">पसंद टेस्ट दोबारा करें</string>
-    <string name="taste_redo_subtitle">A या B चुनें, आम तौर पर 5 से 7 राउंड। नतीजा आपके बेस और ट्रेबल की जगह लेगा (गर्माहट और वोकल 0 पर जाएंगे); आपका साउंड चेक वैसा ही रहेगा।</string>
+    <string name="taste_redo_subtitle">एक ही संगीत, बस बेस और ट्रेबल अलग। नतीजा आपके बेस और ट्रेबल की जगह लेगा (गर्माहट और वोकल 0 पर जाएंगे); आपका साउंड चेक वैसा ही रहेगा।</string>
     <string name="taste_music">संगीत</string>
     <string name="taste_music_hint">जिस गाने को आप अच्छी तरह जानते हों, वह सबसे अच्छा रहता है। सिर्फ़ आपके फ़ोन पर मौजूद फ़ाइलें।</string>
     <string name="taste_volume">सुनने का वॉल्यूम</string>
@@ -177,13 +181,13 @@
     <string name="taste_hear_b">B भी सुनें, फिर चुनें।</string>
     <string name="taste_question">आपको कौन-सा ज़्यादा अच्छा लगा?</string>
     <string name="taste_a_better">A बेहतर है</string>
-    <string name="taste_same">एक जैसे</string>
+    <string name="taste_same">पता नहीं</string>
     <string name="taste_b_better">B बेहतर है</string>
     <string name="taste_finish">अभी खत्म करें</string>
     <string name="taste_round">राउंड %1$d</string>
     <string name="taste_rounds_usual">आम तौर पर 5 से 7</string>
     <string name="taste_new_pair">नई जोड़ी। दोनों को फिर से सुनें।</string>
-    <string name="taste_how">जितनी बार चाहें, स्विच करने के लिए A और B पर टैप करें।</string>
+    <string name="taste_how">स्विच करने के लिए A और B पर टैप करें। सिर्फ़ बेस और ट्रेबल अलग हैं।</string>
     <string name="taste_pause_music">संगीत रोकें</string>
     <string name="taste_a">A</string>
     <string name="taste_b">B</string>

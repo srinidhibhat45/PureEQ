@@ -167,10 +167,14 @@
     <string name="taste_intro_start">Empezar a comparar</string>
     <string name="taste_intro_skip">Omitir, usar solo la prueba de escucha</string>
     <string name="taste_intro_headline">Ahora, ¿qué te gusta?</string>
-    <string name="taste_intro_subtitle">Elige A o B con la misma música. Ambas suenan igual de fuerte, así que confía en tus oídos. Normalmente de 5 a 7 rondas.</string>
+    <string name="taste_intro_subtitle">La misma música, con distintos graves y agudos.</string>
+    <string name="taste_steps_title">Cómo funciona</string>
+    <string name="taste_step_1">Reproduce la música y cambia entre A y B.</string>
+    <string name="taste_step_2">Elige la que te guste, o No lo sé.</string>
+    <string name="taste_step_3">Normalmente de 5 a 7 rondas. No hay respuestas incorrectas.</string>
     <!-- "Restablecer" is a button in Fine-tune (editor_reset). -->
     <string name="taste_redo_headline">Repetir la prueba de gustos</string>
-    <string name="taste_redo_subtitle">Elige A o B; normalmente de 5 a 7 rondas. El resultado sustituye tus graves y agudos (la calidez y las voces vuelven a 0); tu prueba de escucha no cambia.</string>
+    <string name="taste_redo_subtitle">La misma música, con distintos graves y agudos. El resultado sustituye tus graves y agudos (la calidez y las voces vuelven a 0); tu prueba de escucha no cambia.</string>
     <string name="taste_music">Música</string>
     <string name="taste_music_hint">Funciona mejor una canción que conozcas bien. Solo archivos de tu teléfono.</string>
     <string name="taste_volume">Volumen de escucha</string>
@@ -181,13 +185,13 @@
     <string name="taste_hear_b">Escucha también B y luego elige.</string>
     <string name="taste_question">¿Cuál te gusta más?</string>
     <string name="taste_a_better">A es mejor</string>
-    <string name="taste_same">Igual</string>
+    <string name="taste_same">No lo sé</string>
     <string name="taste_b_better">B es mejor</string>
     <string name="taste_finish">Terminar ya</string>
     <string name="taste_round">Ronda %1$d</string>
     <string name="taste_rounds_usual">normalmente de 5 a 7</string>
     <string name="taste_new_pair">Nuevo par. Vuelve a escuchar ambas.</string>
-    <string name="taste_how">Toca A y B para cambiar tantas veces como quieras.</string>
+    <string name="taste_how">Toca A y B para cambiar. Solo cambian graves y agudos.</string>
     <string name="taste_pause_music">Pausar música</string>
     <string name="taste_a">A</string>
     <string name="taste_b">B</string>

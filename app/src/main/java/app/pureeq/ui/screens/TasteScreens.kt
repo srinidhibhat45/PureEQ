@@ -18,6 +18,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -54,7 +55,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.res.stringResource
+import app.pureeq.ui.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.liveRegion
@@ -129,6 +130,16 @@ fun TasteIntroScreen(vm: AppViewModel) {
                 stringResource(R.string.taste_intro_headline),
                 stringResource(R.string.taste_intro_subtitle),
             )
+        }
+        // Spells out what A and B are and what a choice does: testers found the bare A/B unclear (1.8.1).
+        SectionCard {
+            Text(stringResource(R.string.taste_steps_title), style = MaterialTheme.typography.titleSmall)
+            listOf(R.string.taste_step_1, R.string.taste_step_2, R.string.taste_step_3).forEachIndexed { i, step ->
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text("${i + 1}", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
+                    Text(stringResource(step), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
         }
         SectionCard {
             Text(stringResource(R.string.taste_music), style = MaterialTheme.typography.titleSmall)
@@ -283,13 +294,15 @@ private fun ChoiceButton(text: String, modifier: Modifier, outlined: Boolean = f
         haptics.performHapticFeedback(HapticFeedbackType.Confirm)
         onClick()
     }
+    // Narrow side padding so the three answers fit one even row; AdaptiveButtons stacks them when they don't.
+    val pad = PaddingValues(horizontal = 8.dp)
     if (outlined) {
-        OutlinedButton(onClick = tap, enabled = enabled, modifier = modifier.heightIn(min = 54.dp), shape = RoundedCornerShape(16.dp)) {
-            Text(text, textAlign = TextAlign.Center)
+        OutlinedButton(onClick = tap, enabled = enabled, modifier = modifier.heightIn(min = 54.dp), shape = RoundedCornerShape(16.dp), contentPadding = pad) {
+            Text(text, textAlign = TextAlign.Center, maxLines = 1)
         }
     } else {
-        Button(onClick = tap, enabled = enabled, modifier = modifier.heightIn(min = 54.dp), shape = RoundedCornerShape(16.dp)) {
-            Text(text, textAlign = TextAlign.Center)
+        Button(onClick = tap, enabled = enabled, modifier = modifier.heightIn(min = 54.dp), shape = RoundedCornerShape(16.dp), contentPadding = pad) {
+            Text(text, textAlign = TextAlign.Center, maxLines = 1)
         }
     }
 }

@@ -6,19 +6,19 @@
     <string name="setup_intro_title">New profile</string>
     <string name="setup_intro_start">Start</string>
     <string name="setup_intro_headline">Let\'s find your sound</string>
-    <string name="setup_intro_subtitle">A listening check for each ear, then a short taste test.</string>
+    <string name="setup_intro_subtitle">A listening check for each ear, then a taste test.</string>
     <!-- The three steps of making a profile, each a title and a text. "Yes" is the listening
          check's answer button, "A" and "B" the taste test's two options. -->
     <string name="setup_intro_step_check">1 · Listening check</string>
-    <string name="setup_intro_step_check_text">Tap Yes whenever you hear a beep, even faintly.</string>
+    <string name="setup_intro_step_check_text">Tap Yes each time you hear a beep.</string>
     <string name="setup_intro_step_taste">2 · Taste</string>
     <string name="setup_intro_step_taste_text">Pick A or B on music. Usually 5 to 7 rounds.</string>
     <string name="setup_intro_step_eq">3 · Your EQ</string>
-    <string name="setup_intro_step_eq_text">Apply it to all audio, or export it to your EQ app.</string>
+    <string name="setup_intro_step_eq_text">Use it on all audio, or export it.</string>
     <!-- A heading and its tips; each tip is shown after a bullet. -->
     <string name="setup_intro_tips">Before you start</string>
     <string name="setup_intro_tip_room">A quiet room, headphones worn as usual.</string>
-    <string name="setup_intro_tip_effects">Other sound effects and EQs off, including in your earbuds\' app.</string>
+    <string name="setup_intro_tip_effects">Other EQs off, even in your earbuds\' app.</string>
     <string name="setup_intro_tip_noise_cancelling">Noise cancelling on, transparency off.</string>
     <!-- A switch to include the listening check. Under it, the chosen length, or this text when it is off. -->
     <string name="setup_intro_check">Listening check</string>
@@ -31,7 +31,7 @@
     <string name="setup_headphones_continue_without">Continue without headphones</string>
     <string name="setup_headphones_headline">Put on your headphones</string>
     <string name="setup_headphones_subtitle">Use the pair you\'ll listen with.</string>
-    <string name="setup_headphones_none">No headphones detected. The listening check needs them.</string>
+    <string name="setup_headphones_none">No headphones found. The check needs them.</string>
     <!-- The kind of headphones: a heading and two choices. -->
     <string name="setup_headphones_type">Type</string>
     <string name="setup_headphones_in_ear">In-ear / earbuds</string>
@@ -39,14 +39,14 @@
 
     <!-- ===== Setup: what the headphones are for (the profile's listening mode) ===== -->
     <string name="setup_use_title">Your use</string>
-    <string name="setup_use_headline">What will you mostly use them for?</string>
+    <string name="setup_use_headline">What do you listen to most?</string>
     <!-- %1$s: the headphones, such as "Galaxy Buds2 Pro". -->
     <string name="setup_use_headline_named">What will you mostly use %1$s for?</string>
     <string name="setup_use_subtitle">PureEQ tunes your sound for it.</string>
     <string name="setup_use_switch_later">Not sure? Pick Auto. You can switch any time.</string>
     <!-- The headphone model, picked from AutoEq's database. -->
     <string name="setup_model_title">Model (optional)</string>
-    <string name="setup_model_add">Add your model\'s lab-measured correction from AutoEq (over 6,000 headphones).</string>
+    <string name="setup_model_add">Add lab measurements for your model from AutoEq.</string>
     <string name="setup_model_find">Find my headphones</string>
     <string name="setup_model_change">Change</string>
     <!-- Under the picked model's name. %1$s: the target curve's name, shown as it is, such as "Harman in-ear 2019". -->
@@ -198,14 +198,18 @@
     <string name="taste_music_loops">Loops while you compare</string>
     <string name="taste_music_mine">My song</string>
     <string name="taste_music_built_in">Built-in track</string>
-    <!-- Before the taste test. "Same" is the answer button for no preference. -->
+    <!-- Before the taste test. "Can't tell" (taste_same) is the answer button for no preference. -->
     <string name="taste_intro_start">Start comparing</string>
     <string name="taste_intro_skip">Skip, use the listening check only</string>
     <string name="taste_intro_headline">Now, what do you like?</string>
-    <string name="taste_intro_subtitle">Pick A or B on the same music. Both are equally loud, so trust your ears. Usually 5 to 7 rounds.</string>
+    <string name="taste_intro_subtitle">Same music, different bass and treble.</string>
+    <string name="taste_steps_title">How it works</string>
+    <string name="taste_step_1">Play the music, then switch between A and B.</string>
+    <string name="taste_step_2">Pick the one you like, or Can\'t tell.</string>
+    <string name="taste_step_3">Usually 5 to 7 rounds. No wrong answers.</string>
     <!-- Before redoing the taste test of a saved profile, from Fine-tune. -->
     <string name="taste_redo_headline">Redo the taste test</string>
-    <string name="taste_redo_subtitle">Pick A or B, usually 5 to 7 rounds. The result replaces your bass and treble (warmth and vocals go to 0); your listening check stays.</string>
+    <string name="taste_redo_subtitle">Same music, different bass and treble. The result replaces your bass and treble (warmth and vocals go to 0); your listening check stays.</string>
     <string name="taste_music">Music</string>
     <string name="taste_music_hint">A song you know well works best. Files on your phone only.</string>
     <string name="taste_volume">Listening volume</string>
@@ -217,7 +221,7 @@
     <string name="taste_hear_b">Listen to B as well, then choose.</string>
     <string name="taste_question">Which do you enjoy more?</string>
     <string name="taste_a_better">A is better</string>
-    <string name="taste_same">Same</string>
+    <string name="taste_same">Can\'t tell</string>
     <string name="taste_b_better">B is better</string>
     <string name="taste_finish">Finish now</string>
     <!-- %1$d: the number of the round being played. -->
@@ -225,7 +229,7 @@
     <!-- Next to the round: how many rounds it usually takes. -->
     <string name="taste_rounds_usual">usually 5 to 7</string>
     <string name="taste_new_pair">New pair. Listen to both again.</string>
-    <string name="taste_how">Tap A and B to switch as often as you like.</string>
+    <string name="taste_how">Tap A and B to switch. Only bass and treble differ.</string>
     <string name="taste_pause_music">Pause music</string>
     <!-- The letters on the two big tiles; the same letters as in the texts about A and B. -->
     <string name="taste_a">A</string>

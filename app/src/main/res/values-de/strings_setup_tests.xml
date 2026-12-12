@@ -183,10 +183,14 @@
     <string name="taste_intro_start">Vergleich starten</string>
     <string name="taste_intro_skip">Überspringen, nur Hörcheck nutzen</string>
     <string name="taste_intro_headline">Und jetzt: Was gefällt dir?</string>
-    <string name="taste_intro_subtitle">Wähle bei derselben Musik A oder B. Beide sind gleich laut, also vertrau deinen Ohren. Meist 5 bis 7 Runden.</string>
+    <string name="taste_intro_subtitle">Dieselbe Musik, anderer Bass und andere Höhen.</string>
+    <string name="taste_steps_title">So funktioniert es</string>
+    <string name="taste_step_1">Spiel die Musik ab und wechsle zwischen A und B.</string>
+    <string name="taste_step_2">Wähle, was dir gefällt, oder Weiß nicht.</string>
+    <string name="taste_step_3">Meist 5 bis 7 Runden. Es gibt keine falschen Antworten.</string>
     <!-- Before redoing the taste test of a saved profile, from Fine-tune. „Zurücksetzen“ is a button there. -->
     <string name="taste_redo_headline">Geschmackstest wiederholen</string>
-    <string name="taste_redo_subtitle">Wähle A oder B, meist 5 bis 7 Runden. Das Ergebnis ersetzt deinen Bass und deine Höhen (Wärme und Stimmen gehen auf 0); dein Hörcheck bleibt.</string>
+    <string name="taste_redo_subtitle">Dieselbe Musik, anderer Bass und andere Höhen. Das Ergebnis ersetzt deinen Bass und deine Höhen (Wärme und Stimmen gehen auf 0); dein Hörcheck bleibt.</string>
     <string name="taste_music">Musik</string>
     <string name="taste_music_hint">Ein Song, den du gut kennst, funktioniert am besten. Nur Dateien auf deinem Handy.</string>
     <string name="taste_volume">Hörlautstärke</string>
@@ -198,7 +202,7 @@
     <string name="taste_hear_b">Hör dir auch B an, dann wähle.</string>
     <string name="taste_question">Was gefällt dir besser?</string>
     <string name="taste_a_better">A ist besser</string>
-    <string name="taste_same">Gleich</string>
+    <string name="taste_same">Weiß nicht</string>
     <string name="taste_b_better">B ist besser</string>
     <string name="taste_finish">Jetzt beenden</string>
     <!-- %1$d: the number of the round being played. -->
@@ -206,7 +210,7 @@
     <!-- Next to the round: how many rounds it usually takes. -->
     <string name="taste_rounds_usual">meist 5 bis 7</string>
     <string name="taste_new_pair">Neues Paar. Hör dir beide noch einmal an.</string>
-    <string name="taste_how">Tippe auf A und B, um so oft du willst zu wechseln.</string>
+    <string name="taste_how">Tippe auf A und B zum Wechseln. Nur Bass und Höhen sind anders.</string>
     <string name="taste_pause_music">Musik pausieren</string>
     <!-- The letters on the two big tiles; the same letters as in the texts about A and B. -->
     <string name="taste_a">A</string>

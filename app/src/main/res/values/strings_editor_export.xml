@@ -24,13 +24,13 @@
     <!-- Over the EQ chart. %1$s: the preamp gain, such as "-6.1". -->
 
     <!-- Card for hearing the profile with music. -->
-    <string name="editor_listen">Listen</string>
+    <string name="editor_listen">Hear the difference</string>
     <string name="editor_play">Play</string>
     <string name="editor_pause">Pause</string>
     <!-- Switch between the music with the EQ and without it. -->
-    <string name="editor_eq_on">EQ on</string>
-    <string name="editor_eq_off">Off</string>
-    <string name="editor_loudness_matched">On and off are loudness-matched.</string>
+    <string name="editor_eq_on">Your sound</string>
+    <string name="editor_eq_off">Original</string>
+    <string name="editor_loudness_matched">Both are equally loud, so you hear only the tuning.</string>
 
     <!-- The listening mode card: a heading above Auto and the four modes (Gaming, Music, Voice, General). -->
     <string name="editor_mode">Tuned for</string>

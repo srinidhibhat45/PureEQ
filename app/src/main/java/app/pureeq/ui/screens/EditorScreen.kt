@@ -47,10 +47,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.stringResource
+import app.pureeq.ui.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.pureeq.R
@@ -134,6 +135,30 @@ fun EditorScreen(vm: AppViewModel) {
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(14.dp),
         )
+        // Hearing the difference comes first: testers missed it further down (1.8.1).
+        SectionCard {
+            Text(stringResource(R.string.editor_listen), style = MaterialTheme.typography.titleSmall)
+            // The switch gets the full width so its labels stay on one line; Play sits under it.
+            SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+                SegmentedButton(selected = e.eqOn, onClick = { vm.setEqOn(true) }, shape = SegmentedButtonDefaults.itemShape(0, 2)) {
+                    Text(stringResource(R.string.editor_eq_on), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                SegmentedButton(selected = !e.eqOn, onClick = { vm.setEqOn(false) }, shape = SegmentedButtonDefaults.itemShape(1, 2)) {
+                    Text(stringResource(R.string.editor_eq_off), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+            }
+            FilledTonalButton(onClick = { vm.setPreview(!e.previewing || !playing) }, modifier = Modifier.fillMaxWidth()) {
+                Icon(if (e.previewing && playing) Icons.Rounded.Pause else Icons.Rounded.PlayArrow, null)
+                Spacer(Modifier.width(6.dp))
+                Text(stringResource(if (e.previewing && playing) R.string.editor_pause else R.string.editor_play))
+            }
+            Text(
+                stringResource(R.string.editor_loudness_matched),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            MusicPicker(vm)
+        }
         SectionCard {
             val eq = e.eq
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -160,26 +185,6 @@ fun EditorScreen(vm: AppViewModel) {
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-        }
-        SectionCard {
-            Text(stringResource(R.string.editor_listen), style = MaterialTheme.typography.titleSmall)
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                FilledTonalButton(onClick = { vm.setPreview(!e.previewing || !playing) }) {
-                    Icon(if (e.previewing && playing) Icons.Rounded.Pause else Icons.Rounded.PlayArrow, null)
-                    Spacer(Modifier.width(6.dp))
-                    Text(stringResource(if (e.previewing && playing) R.string.editor_pause else R.string.editor_play))
-                }
-                SingleChoiceSegmentedButtonRow(Modifier.weight(1f)) {
-                    SegmentedButton(selected = e.eqOn, onClick = { vm.setEqOn(true) }, shape = SegmentedButtonDefaults.itemShape(0, 2)) { Text(stringResource(R.string.editor_eq_on)) }
-                    SegmentedButton(selected = !e.eqOn, onClick = { vm.setEqOn(false) }, shape = SegmentedButtonDefaults.itemShape(1, 2)) { Text(stringResource(R.string.editor_eq_off)) }
-                }
-            }
-            Text(
-                stringResource(R.string.editor_loudness_matched),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            MusicPicker(vm)
         }
         // What volume-linked bass adds right now, when the system-wide EQ is playing this profile.
         val shelves by EqRuntime.volumeShelves.collectAsStateWithLifecycle()

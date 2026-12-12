@@ -14,12 +14,12 @@
     <string name="editor_right">Droite</string>
     <string name="editor_both_ears">Les deux oreilles</string>
 
-    <string name="editor_listen">Écouter</string>
+    <string name="editor_listen">Entendre la différence</string>
     <string name="editor_play">Lire</string>
     <string name="editor_pause">Pause</string>
-    <string name="editor_eq_on">EQ activé</string>
-    <string name="editor_eq_off">Désactivé</string>
-    <string name="editor_loudness_matched">Activé et désactivé ont le même volume perçu.</string>
+    <string name="editor_eq_on">Votre son</string>
+    <string name="editor_eq_off">Original</string>
+    <string name="editor_loudness_matched">Même volume des deux côtés : vous n’entendez que le réglage.</string>
 
     <string name="editor_fine_tuning">Ajustements</string>
     <string name="editor_changed">Modifié par rapport à la suggestion de PureEQ : %1$s.</string>

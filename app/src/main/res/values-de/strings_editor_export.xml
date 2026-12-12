@@ -22,13 +22,13 @@
     <!-- %1$s: the preamp gain, such as "-6.1". -->
 
     <!-- Card for hearing the profile with music. -->
-    <string name="editor_listen">Anhören</string>
+    <string name="editor_listen">Den Unterschied hören</string>
     <string name="editor_play">Abspielen</string>
     <string name="editor_pause">Pausieren</string>
     <!-- Switch between the music with the EQ and without it. -->
-    <string name="editor_eq_on">EQ an</string>
-    <string name="editor_eq_off">Aus</string>
-    <string name="editor_loudness_matched">An und Aus sind auf gleiche Lautheit abgeglichen.</string>
+    <string name="editor_eq_on">Dein Klang</string>
+    <string name="editor_eq_off">Original</string>
+    <string name="editor_loudness_matched">Beide sind gleich laut, du hörst nur die Abstimmung.</string>
 
     <!-- The Fine-tuning card. -->
     <string name="editor_fine_tuning">Feinabstimmung</string>

@@ -15,12 +15,12 @@
     <string name="editor_right">Direito</string>
     <string name="editor_both_ears">Os dois ouvidos</string>
 
-    <string name="editor_listen">Ouvir</string>
+    <string name="editor_listen">Ouça a diferença</string>
     <string name="editor_play">Tocar</string>
     <string name="editor_pause">Pausar</string>
-    <string name="editor_eq_on">Com EQ</string>
-    <string name="editor_eq_off">Sem EQ</string>
-    <string name="editor_loudness_matched">Com e sem EQ têm o mesmo volume percebido.</string>
+    <string name="editor_eq_on">Seu som</string>
+    <string name="editor_eq_off">Original</string>
+    <string name="editor_loudness_matched">Os dois têm o mesmo volume: você ouve só o ajuste.</string>
 
     <string name="editor_fine_tuning">Ajustes finos</string>
     <!-- %1$s: itens editor_changed_* unidos por editor_changed_separator. -->

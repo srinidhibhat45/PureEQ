@@ -8,6 +8,7 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
@@ -105,13 +106,27 @@ private val Light = lightColorScheme(
     outlineVariant = Color(0xFFD7DAE0),
 )
 
+/**
+ * Headings that need two lines break into two even lines instead of a full line and one stray word
+ * (Android 13+). Body text keeps full-width lines (LineBreak.Paragraph); copy is kept short enough
+ * that it rarely wraps by a word.
+ */
+private val Heading = LineBreak(LineBreak.Strategy.Balanced, LineBreak.Strictness.Normal, LineBreak.WordBreak.Default)
+
 private val AppTypography = Typography().let { t ->
+    fun TextStyle.h() = copy(lineBreak = Heading)
+    fun TextStyle.p() = copy(lineBreak = LineBreak.Paragraph)
     t.copy(
-        headlineLarge = t.headlineLarge.copy(fontWeight = FontWeight.SemiBold, letterSpacing = (-0.5).sp),
-        headlineMedium = t.headlineMedium.copy(fontWeight = FontWeight.SemiBold, letterSpacing = (-0.25).sp),
-        headlineSmall = t.headlineSmall.copy(fontWeight = FontWeight.SemiBold),
-        titleLarge = t.titleLarge.copy(fontWeight = FontWeight.SemiBold),
-        titleMedium = t.titleMedium.copy(fontWeight = FontWeight.SemiBold),
+        headlineLarge = t.headlineLarge.copy(fontWeight = FontWeight.SemiBold, letterSpacing = (-0.5).sp).h(),
+        headlineMedium = t.headlineMedium.copy(fontWeight = FontWeight.SemiBold, letterSpacing = (-0.25).sp).h(),
+        headlineSmall = t.headlineSmall.copy(fontWeight = FontWeight.SemiBold).h(),
+        titleLarge = t.titleLarge.copy(fontWeight = FontWeight.SemiBold).h(),
+        titleMedium = t.titleMedium.copy(fontWeight = FontWeight.SemiBold).h(),
+        titleSmall = t.titleSmall.h(),
+        // Material's body tracking (0.5/0.25/0.4 sp) reads loose next to the titles; tighter is cleaner.
+        bodyLarge = t.bodyLarge.copy(letterSpacing = 0.15.sp).p(),
+        bodyMedium = t.bodyMedium.copy(letterSpacing = 0.15.sp).p(),
+        bodySmall = t.bodySmall.copy(letterSpacing = 0.2.sp).p(),
         labelLarge = t.labelLarge.copy(fontWeight = FontWeight.SemiBold),
     )
 }

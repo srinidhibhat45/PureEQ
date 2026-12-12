@@ -17,12 +17,12 @@
     <!-- %1$s: the preamp gain, such as "-6.1". -->
 
     <!-- Card for hearing the profile with music. -->
-    <string name="editor_listen">सुनें</string>
+    <string name="editor_listen">फ़र्क सुनें</string>
     <string name="editor_play">चलाएं</string>
     <string name="editor_pause">रोकें</string>
-    <string name="editor_eq_on">EQ चालू</string>
-    <string name="editor_eq_off">बंद</string>
-    <string name="editor_loudness_matched">चालू और बंद की लाउडनेस बराबर है।</string>
+    <string name="editor_eq_on">आपकी साउंड</string>
+    <string name="editor_eq_off">ओरिजिनल</string>
+    <string name="editor_loudness_matched">दोनों की आवाज़ बराबर है, आप सिर्फ़ ट्यूनिंग सुनते हैं।</string>
 
     <!-- The Fine-tuning card. -->
     <string name="editor_fine_tuning">फ़ाइन-ट्यूनिंग</string>
